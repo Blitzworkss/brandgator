@@ -1,0 +1,42 @@
+/* Responsive Breakpoints (360px - 1920px) */
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .section-dark,
+  .section-surface-dark,
+  .section-light,
+  .section-white {
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .page-hero {
+    padding: 56px 0 48px;
+  }
+
+  .section-dark,
+  .section-surface-dark,
+  .section-light,
+  .section-white {
+    padding: 64px 0;
+  }
+
+  .btn {
+    padding: 13px 22px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 430px) {
+  .container {
+    padding: 0 16px;
+  }
+}

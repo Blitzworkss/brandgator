@@ -1,0 +1,39 @@
+:root {
+  /* Core Brand Surfaces */
+  --bg-dark: #0F0E0D;
+  --surface-dark: #1C1C1B;
+  --bg-light: #F5F5F5;
+  --surface-white: #FFFFFF;
+
+  /* Brand Accents */
+  --orange: #F68538;
+  --orange-block: #F58537;
+  --pink: #FA316C;
+  --green: #528020;
+
+  /* Typography & Contrast */
+  --ink-light: #FFFFFF;
+  --ink-muted-dark: rgba(255, 255, 255, 0.74);
+  --ink-dark: #202020;
+  --ink-muted-light: rgba(32, 32, 32, 0.72);
+
+  /* Hairlines & Borders */
+  --hairline-dark: rgba(255, 255, 255, 0.12);
+  --hairline-light: rgba(32, 32, 32, 0.14);
+
+  /* Layout & Motion */
+  --container: 1280px;
+  --ease: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 88px;
+  --space-10: 112px;
+}
