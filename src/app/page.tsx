@@ -8,7 +8,7 @@ import { WhyBrandGator } from "@/components/home/WhyBrandGator";
 import { ContactCTA } from "@/components/home/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "BrandGator — Your Partner in Effective Marketing",
+  title: "BrandGator | Your Partner in Effective Marketing",
   description:
     "Established Brand Management Agency combining traditional and new-age marketing to help brands grow, connect, and make an impact.",
   alternates: {

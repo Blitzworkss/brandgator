@@ -16,8 +16,16 @@
   align-items: center;
 }
 
+.hero-grid > *,
+.about-grid > *,
+.contact-grid > *,
+.work-grid > *,
+.why-grid > * {
+  min-width: 0;
+}
+
 .hero-title {
-  font-size: clamp(3.1rem, 6.6vw, 6rem);
+  font-size: clamp(2.4rem, 6.8vw, 6rem);
   color: #FFFFFF;
   margin: 18px 0 24px;
 }
@@ -105,6 +113,7 @@
   padding: 68px 0;
   background: var(--surface-dark);
   border-bottom: 1px solid var(--hairline-dark);
+  overflow: hidden;
 }
 
 .trusted-top {
@@ -161,25 +170,24 @@
 /* Homepage Client Logo Carousel */
 .carousel-viewport {
   position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   overflow: hidden;
   border-top: 1px solid var(--hairline-dark);
   border-bottom: 1px solid var(--hairline-dark);
   padding: 20px 0;
   touch-action: pan-y;
-  mask-image: linear-gradient(
-    to right,
-    transparent 0%,
-    #000 3%,
-    #000 97%,
-    transparent 100%
-  );
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent 0%,
-    #000 3%,
-    #000 97%,
-    transparent 100%
-  );
+  mask-image: linear-gradient(to right,
+      transparent 0%,
+      #000 3%,
+      #000 97%,
+      transparent 100%);
+  -webkit-mask-image: linear-gradient(to right,
+      transparent 0%,
+      #000 3%,
+      #000 97%,
+      transparent 100%);
 }
 
 .carousel-track {
@@ -680,6 +688,7 @@
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
+
   .hero-grid,
   .about-grid,
   .contact-grid {
@@ -738,8 +747,29 @@
     gap: 8px;
   }
 
+  .work-media {
+    aspect-ratio: auto;
+    min-height: 220px;
+    padding: 48px 20px 44px;
+  }
+
+  .hero-frame {
+    padding: 24px;
+  }
+
   .contact-card {
     padding: 28px 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn,
+  .contact-card .btn {
+    width: 100%;
   }
 }
 

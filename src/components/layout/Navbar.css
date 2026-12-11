@@ -145,6 +145,7 @@
     opacity: 0;
     transform: translateY(-8px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -187,13 +188,29 @@
   color: var(--ink-muted-dark);
 }
 
+@media (max-width: 1080px) {
+  .nav-center {
+    gap: 22px;
+  }
+}
+
 @media (max-width: 900px) {
   .nav-grid {
-    grid-template-columns: auto auto;
+    grid-template-columns: 1fr auto;
+    height: 72px;
   }
 
+  .brand-logo {
+    height: 46px;
+  }
+
+  .mobile-drawer {
+    inset: 72px 0 0 0;
+  }
+
+  .nav-primary,
   .nav-center,
-  .nav-cta {
+  .nav-right .nav-cta {
     display: none;
   }
 

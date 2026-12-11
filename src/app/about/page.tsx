@@ -29,7 +29,7 @@ export default function AboutPage() {
               Built For Brands <span>Ready To Grow</span>
             </h1>
             <p className="page-hero-copy">
-              {AGENCY_PROFILE.experienceSummary} — helping businesses from
+              {AGENCY_PROFILE.experienceSummary}. Helping businesses from
               neighbourhood ventures to ambitious startups tell a story worth
               remembering.
             </p>

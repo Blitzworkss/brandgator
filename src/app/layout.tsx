@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://brandgator.in"
   ),
   title: {
-    default: "BrandGator — Your Partner in Effective Marketing",
+    default: "BrandGator | Your Partner in Effective Marketing",
     template: "%s | BrandGator",
   },
   description:
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     apple: "/assets/brand/brandgator-primary-logo.png",
   },
   openGraph: {
-    title: "BrandGator — Your Partner in Effective Marketing",
+    title: "BrandGator | Your Partner in Effective Marketing",
     description:
       "Combining traditional and new-age marketing to help brands grow, connect, and make an impact.",
     url: "https://brandgator.in/",

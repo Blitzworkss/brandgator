@@ -209,13 +209,13 @@ export const FOUNDER_PROFILE = {
 
 export const AGENCY_PROFILE = {
   experienceSummary:
-    "Mumbai-based Marketing, Advertising & Branding Agency (~7–8 years of experience)",
+    "Mumbai-based Marketing, Advertising & Branding Agency (7 to 8 years of experience)",
   aboutLead:
     "BrandGator is a Mumbai-based marketing, advertising and branding agency dedicated to helping brands grow and excel through effective marketing strategies.",
   aboutBody:
-    "Combining traditional and new-age marketing across branding, websites, social media, influencer marketing, advertising and SEO, we ensure that your business meets its goals in a timely and efficient manner—growing our relationship beyond just a Client and a Brand Manager.",
+    "Combining traditional and new-age marketing across branding, websites, social media, influencer marketing, advertising and SEO, we ensure that your business meets its goals in a timely and efficient manner, growing our relationship beyond just a Client and a Brand Manager.",
   vision:
-    "We believe great marketing is a win for everyone—when a brand creates content that speaks to what its audience truly desires, both the brand and its audience grow together.",
+    "We believe great marketing is a win for everyone. When a brand creates content that speaks to what its audience truly desires, both the brand and its audience grow together.",
   visionParagraphs: [
     "We believe great marketing is a win for everyone. When a brand creates content that speaks to what its audience truly desires, the brand grows, the audience feels understood, and a lasting bond is built between the two. That belief is the foundation of everything we do at BrandGator, because effective marketing should never be a privilege of large corporations alone. Every business, from a neighbourhood venture to an ambitious startup, deserves a story worth telling and the tools to tell it well.",
     "In a world full of noise, we choose to be unique. Every idea we create is shaped around real human desires and crafted to feel perfectly right for the people it is meant to reach. We bring creativity and strategy together, across branding, websites, social media, influencer marketing, advertising and SEO, so that every campaign looks great and works even harder. For us, a strong brand is more than a logo. It is the trust a business earns and the story people remember.",
@@ -224,5 +224,5 @@ export const AGENCY_PROFILE = {
   mission:
     "To make it simple for brands to grow in their respective industries and excel with the magic of effective marketing.",
   nextSteps:
-    "We will draft a detailed proposal outlining our suggested strategies and timelines, then schedule a follow-up meeting to review and refine the plan—growing our relationship beyond just a Client and a Brand Manager.",
+    "We will draft a detailed proposal outlining our suggested strategies and timelines, then schedule a follow-up meeting to review and refine the plan, growing our relationship beyond just a Client and a Brand Manager.",
 };

@@ -60,7 +60,7 @@ export function Navbar() {
             />
           </Link>
 
-          <nav aria-label="Primary Navigation">
+          <nav className="nav-primary" aria-label="Primary Navigation">
             <ul className="nav-center">
               {NAV_LINKS.map((item) => {
                 const isActive =

@@ -35,8 +35,12 @@
   }
 }
 
-@media (max-width: 430px) {
+@media (max-width: 480px) {
   .container {
     padding: 0 16px;
+  }
+
+  .btn {
+    max-width: 100%;
   }
 }

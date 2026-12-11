@@ -108,7 +108,7 @@ export const ADDITIONAL_VERIFIED_CLIENTS: ClientTextEntry[] = [
   { id: "dr-meghana-rane", name: "Dr. Meghana Rane", sector: "Healthcare" },
   { id: "lokmanya-seva-sangh", name: "Lokmanya Seva Sangh, Parle", sector: "Community" },
   { id: "gensis-roleplay", name: "Gensis Roleplay", sector: "Digital Community" },
-  { id: "voavam", name: "Voavam — A Stop For Hope", sector: "Social Impact" },
+  { id: "voavam", name: "Voavam: A Stop For Hope", sector: "Social Impact" },
   { id: "jaiet-aircon", name: "Jaiet Aircon", sector: "HVAC & Engineering" },
   { id: "tanus-food-stop", name: "Tanu's Food Stop", sector: "Food & Beverage" },
   { id: "kitchen-kravings", name: "Kitchen Kravings", sector: "Food & Beverage" },

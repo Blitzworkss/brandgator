@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <section className="not-found-section">
       <Container>
-        <span className="eyebrow">404 — Page Not Found</span>
+        <span className="eyebrow">404: Page Not Found</span>
         <h1 className="display page-hero-title">
           This Page Does Not <span>Exist</span>
         </h1>
