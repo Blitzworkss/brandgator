@@ -1,9 +1,9 @@
 export type ProjectCategory =
   | "all"
   | "social"
-  | "brand"
-  | "performance"
-  | "reddit";
+  | "branding"
+  | "digital"
+  | "content";
 
 export interface ProjectItem {
   slug: string;
@@ -16,19 +16,16 @@ export interface ProjectItem {
   logoHeight?: number;
   services: string[];
   overview: string;
-  creativeStatus: "pending" | "supplied";
-  creativeNote: string;
 }
 
 export const PROJECT_CATEGORIES: { id: ProjectCategory; label: string }[] = [
   { id: "all", label: "All" },
   { id: "social", label: "Social Media" },
-  { id: "brand", label: "Brand Strategy" },
-  { id: "performance", label: "Performance" },
-  { id: "reddit", label: "Reddit Marketing" },
+  { id: "branding", label: "Branding & Strategy" },
+  { id: "digital", label: "Digital & Growth" },
+  { id: "content", label: "Content & Creative" },
 ];
 
-// Verified client portfolio entries. Campaign creative photography/visuals are marked pending until supplied by BrandGator.
 export const PROJECTS: ProjectItem[] = [
   {
     slug: "colors-marathi",
@@ -39,109 +36,93 @@ export const PROJECTS: ProjectItem[] = [
     logo: "/assets/clients/colors-marathi-logo.png",
     logoWidth: 553,
     logoHeight: 487,
-    services: ["Social Media Marketing", "Customized Solutions"],
+    services: ["Social Media Marketing", "Content Creation, Photo & Video"],
     overview:
-      "Verified BrandGator client in broadcast and media. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Campaign creative assets pending confirmation from BrandGator.",
+      "Audience-focused social media communication and campaign support for one of Maharashtra's leading entertainment networks.",
   },
   {
     slug: "sathes-vijay-stores",
     client: "Sathe's Vijay Stores",
     industry: "Heritage Retail · Since 1932",
-    category: "brand",
-    categoryLabel: "Brand Strategy",
+    category: "branding",
+    categoryLabel: "Branding & Brand Strategy",
     logo: "/assets/clients/sathes-vijay-stores-logo.png",
     logoWidth: 304,
     logoHeight: 262,
-    services: ["Customized Solutions", "Timely Implementation"],
+    services: ["Branding & Brand Strategy", "Social Media Marketing"],
     overview:
-      "Verified BrandGator client in heritage retail. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Campaign creative assets pending confirmation from BrandGator.",
+      "Modern brand positioning and digital visibility tailored for a legacy retail business established in 1932.",
   },
   {
     slug: "holbrook-infra-power",
     client: "Holbrook Infra & Power",
     industry: "Infrastructure & Power",
-    category: "performance",
-    categoryLabel: "Performance Marketing",
-    services: ["Market Penetration", "Performance Marketing"],
+    category: "digital",
+    categoryLabel: "Digital & Growth",
+    services: ["Branding & Brand Strategy", "Lead Generation & Email Marketing"],
     overview:
-      "Verified BrandGator client in infrastructure and power. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Standalone logo & campaign creatives pending upload.",
+      "B2B brand communication and digital growth support for an infrastructure and power enterprise.",
   },
   {
     slug: "gensis-roleplay",
     client: "Gensis Roleplay",
     industry: "Digital Community",
-    category: "reddit",
-    categoryLabel: "Reddit Marketing",
-    services: ["Reddit Marketing", "Social Media Marketing"],
+    category: "social",
+    categoryLabel: "Social Media Marketing",
+    services: ["Social Media Marketing", "Content Creation, Photo & Video"],
     overview:
-      "Verified BrandGator client in digital community & gaming. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Standalone logo & campaign creatives pending upload.",
+      "Community-driven visibility and engagement tailored for an online gaming and roleplay audience.",
   },
   {
     slug: "dhanashree-caterers",
     client: "Dhanashree Caterers",
     industry: "Hospitality",
-    category: "social",
-    categoryLabel: "Social Media Marketing",
+    category: "content",
+    categoryLabel: "Content & Creative",
     logo: "/assets/clients/dhanashree-caterers-logo.png",
     logoWidth: 575,
     logoHeight: 141,
-    services: ["Social Media Marketing", "Market Penetration"],
+    services: ["Social Media Marketing", "Logo & Graphic Design"],
     overview:
-      "Verified BrandGator client in hospitality and catering. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Campaign creative assets pending confirmation from BrandGator.",
+      "Creative brand storytelling and social presence built around celebrations and hospitality.",
   },
   {
     slug: "nirmal-corporation",
     client: "Nirmal Corporation",
     industry: "Industrial",
-    category: "performance",
-    categoryLabel: "Performance Marketing",
+    category: "digital",
+    categoryLabel: "Digital & Growth",
     logo: "/assets/clients/nirmal-corporation-logo.png",
     logoWidth: 240,
     logoHeight: 137,
-    services: ["Market Penetration", "Customized Solutions"],
+    services: ["SEO & Link Building", "Lead Generation & Email Marketing"],
     overview:
-      "Verified BrandGator client in the industrial sector. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Campaign creative assets pending confirmation from BrandGator.",
+      "Structured B2B marketing and online discoverability for an industrial manufacturing brand.",
   },
   {
     slug: "passion-family-salon",
     client: "Passion The Family Salon",
     industry: "Beauty & Wellness",
-    category: "social",
-    categoryLabel: "Social Media Marketing",
+    category: "content",
+    categoryLabel: "Content & Creative",
     logo: "/assets/clients/passion-family-salon-logo.png",
     logoWidth: 603,
     logoHeight: 279,
-    services: ["Social Media Marketing", "Timely Implementation"],
+    services: ["Social Media Marketing", "Paid Advertising (PPC)"],
     overview:
-      "Verified BrandGator client in beauty and family wellness. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Campaign creative assets pending confirmation from BrandGator.",
+      "Local audience reach and visual social campaigns for a family salon and grooming brand.",
   },
   {
     slug: "susagade",
     client: "Susagade",
     industry: "Hospitality & Lifestyle",
-    category: "brand",
-    categoryLabel: "Brand Strategy",
+    category: "branding",
+    categoryLabel: "Branding & Brand Strategy",
     logo: "/assets/clients/susagade-logo.png",
     logoWidth: 348,
     logoHeight: 132,
-    services: ["Customized Solutions", "Social Media Marketing"],
+    services: ["Branding & Brand Strategy", "Social Media Marketing"],
     overview:
-      "Verified BrandGator client. Campaign creative visuals and detailed deliverables are pending client-side upload.",
-    creativeStatus: "pending",
-    creativeNote: "Campaign creative assets pending confirmation from BrandGator.",
+      "Distinctive brand identity and audience connection for a hospitality and lifestyle brand.",
   },
 ];

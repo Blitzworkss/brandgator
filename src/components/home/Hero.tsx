@@ -9,13 +9,14 @@ export function Hero() {
     <section className="hero">
       <Container className="hero-grid">
         <div className="hero-stagger">
-          <span className="eyebrow">Brand Management Agency</span>
+          <span className="eyebrow">Mumbai · Brand Management Agency</span>
           <h1 className="display hero-title">
             Your Partner in <span>Effective</span> Marketing.
           </h1>
           <p className="hero-copy">
-            Combining traditional and new-age marketing to help brands grow,
-            connect and make an impact.
+            Bringing creativity and strategy together across branding, social
+            media, websites, SEO and campaigns, so every business tells a story
+            worth remembering.
           </p>
           <div className="hero-actions">
             <Button href="/work" variant="primary">

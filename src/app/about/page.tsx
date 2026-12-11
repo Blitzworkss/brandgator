@@ -38,26 +38,61 @@ export default function AboutPage() {
       </section>
 
       <section className="section-light surface-light">
-        <Container className="editorial-split">
-          <Reveal>
-            <SectionHeading
-              eyebrow="Who We Are"
-              title="Creativity Meets Strategy."
-              tone="light"
-            />
-          </Reveal>
+        <Container>
+          <div className="editorial-split">
+            <Reveal>
+              <SectionHeading
+                eyebrow="Who We Are"
+                title="Creativity Meets Strategy."
+                tone="light"
+              />
+            </Reveal>
 
-          <Reveal delayMs={80}>
-            <p className="editorial-lead">
-              BrandGator is a <strong>Mumbai-based Marketing, Advertising &amp; Branding Agency</strong>{" "}
-              dedicated to helping brands grow and excel through effective
-              marketing strategies.
-            </p>
-            <p className="editorial-body">{AGENCY_PROFILE.aboutBody}</p>
-            <Button href="/services" variant="dark-outline">
-              Explore Our Services
-            </Button>
-          </Reveal>
+            <Reveal delayMs={80}>
+              <p className="editorial-lead">
+                BrandGator is a{" "}
+                <strong>
+                  Mumbai-based Marketing, Advertising &amp; Branding Agency
+                </strong>{" "}
+                dedicated to helping brands grow and excel through effective
+                marketing strategies.
+              </p>
+              <p className="editorial-body">{AGENCY_PROFILE.aboutBody}</p>
+              <Button href="/services" variant="dark-outline">
+                Explore Our Services
+              </Button>
+            </Reveal>
+          </div>
+
+          <div className="why-grid" style={{ marginTop: "56px" }}>
+            <Reveal>
+              <div className="why-card">
+                <h3>7 to 8 Years</h3>
+                <p>
+                  Hands-on experience across traditional brand management and
+                  new-age digital marketing.
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delayMs={60}>
+              <div className="why-card">
+                <h3>Mumbai, India</h3>
+                <p>
+                  Partnering with neighbourhood ventures, growing startups, and
+                  established category brands.
+                </p>
+              </div>
+            </Reveal>
+            <Reveal delayMs={120}>
+              <div className="why-card">
+                <h3>10 Core Services</h3>
+                <p>
+                  Integrated capabilities spanning branding, social media,
+                  websites, SEO, paid media, and outdoor.
+                </p>
+              </div>
+            </Reveal>
+          </div>
         </Container>
       </section>
 
@@ -88,7 +123,8 @@ export default function AboutPage() {
                 key={index}
                 className="editorial-body"
                 style={{
-                  color: index === 0 ? "var(--ink-light)" : "var(--ink-muted-dark)",
+                  color:
+                    index === 0 ? "var(--ink-light)" : "var(--ink-muted-dark)",
                   fontSize: index === 0 ? "1.12rem" : "0.98rem",
                 }}
               >
@@ -103,23 +139,22 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             eyebrow="Vision & Mission"
-            title="Our Vision"
+            title="What Guides Our Work"
             tone="light"
             accent="pink"
           />
 
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "1fr",
-              gap: "24px",
-              marginTop: "36px",
-            }}
-          >
+          <div className="two-col-cards" style={{ marginTop: "36px" }}>
             <Reveal>
               <div className="editorial-card-light">
                 <h3>Our Vision</h3>
-                <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+                <div
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "14px",
+                  }}
+                >
                   {AGENCY_PROFILE.visionParagraphs.map((paragraph, index) => (
                     <p key={index}>{paragraph}</p>
                   ))}
@@ -130,7 +165,18 @@ export default function AboutPage() {
             <Reveal delayMs={80}>
               <div className="editorial-card-light">
                 <h3>Our Mission</h3>
-                <p>{AGENCY_PROFILE.mission}</p>
+                <p style={{ marginBottom: "18px" }}>{AGENCY_PROFILE.mission}</p>
+                <p
+                  style={{
+                    paddingTop: "16px",
+                    borderTop: "1px solid var(--hairline-light)",
+                    color: "var(--pink)",
+                    fontWeight: 600,
+                  }}
+                >
+                  &ldquo;A strong brand is more than a logo. It is the trust a
+                  business earns and the story people remember.&rdquo;
+                </p>
               </div>
             </Reveal>
           </div>

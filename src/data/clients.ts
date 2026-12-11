@@ -88,16 +88,9 @@ export const CLIENT_LOGOS: ClientLogo[] = [
     width: 132,
     height: 101,
   },
-  {
-    id: "client-w-n-arrow",
-    name: "Featured Brand Partner",
-    sector: "Client Logo (Pending Name Confirmation)",
-    logo: "/assets/clients/client-w-n-arrow-logo.png",
-    width: 211,
-    height: 225,
-    needsConfirmation: true,
-  },
 ];
+
+// Note: assets/w png.png (public/assets/clients/client-w-n-arrow-logo.png) is held out of public UI until client confirms brand name.
 
 // Additional verified clients from Brandgator Business Profile.pdf awaiting standalone logo files.
 export const ADDITIONAL_VERIFIED_CLIENTS: ClientTextEntry[] = [

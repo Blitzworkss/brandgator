@@ -24,19 +24,25 @@ export function ProjectCard({ project }: ProjectCardProps) {
           <div className="work-monogram">{project.client}</div>
         )}
 
-        <span className="work-creative-note">{project.creativeNote}</span>
+        <div className="work-stage-footer">
+          <span>{project.industry}</span>
+        </div>
       </div>
 
       <div className="work-header">
         <h3 className="work-client">{project.client}</h3>
-        <span className="work-industry">{project.industry}</span>
+        <span className="work-industry">{project.categoryLabel}</span>
       </div>
 
       <div className="work-details">
-        <div>
-          <strong>Services:</strong> {project.services.join(" · ")}
+        <div className="work-service-tags">
+          {project.services.map((service) => (
+            <span key={service} className="work-service-tag">
+              {service}
+            </span>
+          ))}
         </div>
-        <div>{project.overview}</div>
+        <p>{project.overview}</p>
       </div>
     </article>
   );

@@ -42,12 +42,12 @@ export default function WorkPage() {
         </Container>
       </section>
 
-      <section className="trusted-section" aria-label="Client Logo Showcase">
+      <section className="trusted-section" aria-label="Client Logo Directory">
         <Container>
           <div className="trusted-top">
-            <span className="eyebrow">Supplied Client Logos</span>
+            <span className="eyebrow">Client Logo Directory</span>
             <span className="trusted-note">
-              {CLIENT_LOGOS.length} Brand Marks On File
+              {CLIENT_LOGOS.length} Featured Client Marks
             </span>
           </div>
 
@@ -87,8 +87,8 @@ export default function WorkPage() {
               fontSize: "0.96rem",
             }}
           >
-            Additional client brands featured in the official BrandGator
-            Business Profile whose standalone logo files are awaiting upload.
+            Additional brands BrandGator has partnered with across retail,
+            healthcare, education, hospitality, and enterprise.
           </p>
 
           <div className="roster-grid">

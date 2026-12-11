@@ -10,7 +10,7 @@ import "@/components/pages/Subpages.css";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with BrandGator via phone, WhatsApp, Instagram, or our project enquiry form.",
+    "Get in touch with BrandGator via WhatsApp, phone, Instagram, or our project enquiry form.",
   alternates: {
     canonical: "/contact/",
   },
@@ -36,6 +36,24 @@ export default function ContactPage() {
           <div className="contact-info-stack">
             <div className="contact-card">
               <div className="contact-item">
+                <small>Direct WhatsApp Enquiry</small>
+                <p
+                  style={{
+                    fontSize: "0.92rem",
+                    color: "var(--ink-muted-dark)",
+                    marginBottom: "14px",
+                  }}
+                >
+                  Reach us directly on WhatsApp for quick project discussions
+                  and proposals.
+                </p>
+                <WhatsAppButton
+                  variant="whatsapp"
+                  label="Message Us on WhatsApp"
+                />
+              </div>
+
+              <div className="contact-item">
                 <small>Call &amp; WhatsApp</small>
                 <a href={BRAND_CONTACT.phoneHref}>
                   {BRAND_CONTACT.phoneDisplay}
@@ -53,15 +71,10 @@ export default function ContactPage() {
                 </a>
               </div>
 
-              <div className="contact-item">
-                <small>Official Email</small>
-                <span>
-                  {BRAND_CONTACT.email ??
-                    "Pending client confirmation (use Call, WhatsApp, or this form)"}
-                </span>
+              <div className="contact-item" style={{ borderBottom: "none", paddingBottom: 0 }}>
+                <small>Agency Base</small>
+                <span>Mumbai, India</span>
               </div>
-
-              <WhatsAppButton />
             </div>
           </div>
 

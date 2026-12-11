@@ -6,42 +6,35 @@ import { Reveal } from "@/components/common/Reveal";
 export function ServiceList() {
   return (
     <>
-      <div className="service-detail-grid">
-        {MAIN_SERVICES.map((service, index) => (
-          <Reveal key={service.slug} delayMs={(index % 2) * 60}>
-            <article className="service-detail-card" id={service.slug}>
-              <div>
-                <div className="service-detail-top">
-                  <span className="service-detail-num">{service.number}</span>
-                  <span className="service-detail-focus">Core Service</span>
-                </div>
-                <h2>{service.title}</h2>
-                <p className="service-detail-desc">{service.summary}</p>
-              </div>
+      <div style={{ marginBottom: "56px" }}>
+        <div style={{ marginBottom: "24px" }}>
+          <span className="eyebrow eyebrow--dark">Core Services</span>
+          <h2
+            className="display"
+            style={{
+              fontSize: "clamp(2.2rem, 4vw, 3.4rem)",
+              color: "var(--ink-dark)",
+              marginTop: "10px",
+            }}
+          >
+            Ten Main Offerings
+          </h2>
+        </div>
 
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
-                <Button
-                  href={`/contact?service=${encodeURIComponent(service.title)}`}
-                  variant="primary"
-                >
-                  Enquire About This Service
-                </Button>
-                <Button
-                  href={buildWhatsAppUrl(
-                    `Hi BrandGator, I would like to discuss ${service.title} for our brand.`
-                  )}
-                  external
-                  variant="dark-outline"
-                >
-                  WhatsApp Us
-                </Button>
+        <div className="services-list" style={{ marginTop: "12px" }}>
+          {MAIN_SERVICES.map((service, index) => (
+            <Reveal key={service.slug} delayMs={(index % 4) * 50}>
+              <div className="service-row" id={service.slug}>
+                <span className="service-num">{service.number}</span>
+                <h3>{service.title}</h3>
+                <p>{service.summary}</p>
               </div>
-            </article>
-          </Reveal>
-        ))}
+            </Reveal>
+          ))}
+        </div>
       </div>
 
-      <div style={{ marginTop: "72px" }}>
+      <div>
         <div style={{ marginBottom: "28px" }}>
           <span className="eyebrow eyebrow--dark">Full Capabilities</span>
           <h2
@@ -73,12 +66,21 @@ export function ServiceList() {
                   </ul>
                 </div>
 
-                <div>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
                   <Button
                     href={`/contact?service=${encodeURIComponent(category.title)}`}
+                    variant="primary"
+                  >
+                    Enquire Now
+                  </Button>
+                  <Button
+                    href={buildWhatsAppUrl(
+                      `Hi BrandGator, I would like to discuss ${category.title} for our brand.`
+                    )}
+                    external
                     variant="dark-outline"
                   >
-                    Discuss {category.title}
+                    WhatsApp Us
                   </Button>
                 </div>
               </article>

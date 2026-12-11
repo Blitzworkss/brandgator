@@ -57,11 +57,10 @@ export function FeaturedWork() {
 
         <div className="work-footer-cta">
           <span className="trusted-note">
-            Showing verified client engagements. Campaign creatives pending
-            upload.
+            Client engagements across broadcast, retail, hospitality, and B2B
           </span>
-          <Button href="/work" variant="outline">
-            View Full Portfolio &rarr;
+          <Button href="/work" variant="primary">
+            Explore Full Portfolio &rarr;
           </Button>
         </div>
       </Container>
